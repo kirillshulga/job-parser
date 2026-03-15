@@ -3,5 +3,5 @@
 ## Run
 
 ```bash
-npx tsx src/scripts/run-parser.ts  
+npx tsx src/scripts/run-jobbank.ts  
 ```

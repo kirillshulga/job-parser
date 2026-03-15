@@ -1,4 +1,4 @@
-export interface SearchResult {
+export interface JobbankResult {
     title: string
     companyName: string
     location: string
